@@ -49,10 +49,10 @@
 
   <!-- Third-party analyzers for the library code (compile-time only, not shipped with the packages) -->
   <ItemGroup Condition="'$(IsPackable)' != 'false'">
-    <PackageReference Include="Meziantou.Analyzer" Version="3.0.359" PrivateAssets="all" />
+    <PackageReference Include="Meziantou.Analyzer" Version="3.0.367" PrivateAssets="all" />
     <PackageReference Include="Microsoft.VisualStudio.Threading.Analyzers" Version="18.13.4" PrivateAssets="all" />
     <PackageReference Include="IDisposableAnalyzers" Version="4.0.8" PrivateAssets="all" />
-    <PackageReference Include="Roslynator.Analyzers" Version="5.1.0" PrivateAssets="all" />
+    <PackageReference Include="Roslynator.Analyzers" Version="5.1.1" PrivateAssets="all" />
     <PackageReference Include="SonarAnalyzer.CSharp" Version="10.38.0.16364" PrivateAssets="all" />
   </ItemGroup>
   <ItemGroup Condition="'$(IsPackable)' != 'false'">
