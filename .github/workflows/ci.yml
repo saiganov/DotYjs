@@ -40,7 +40,7 @@ jobs:
       - name: Test (.NET) with coverage
         run: dotnet test --configuration Release --no-build --collect:"XPlat Code Coverage" --results-directory TestResults --settings tests/coverlet.runsettings
       - name: Coverage report
-        uses: danielpalme/ReportGenerator-GitHub-Action@fd404d06b34ea07a99ad9bf691bfc0b2cb9fcdb4 # 5.6.3
+        uses: danielpalme/ReportGenerator-GitHub-Action@88efc4cb9f41da9b7607cac7859e842453cf97ff # 5.6.5
         with:
           reports: TestResults/**/coverage.cobertura.xml
           targetdir: coveragereport
@@ -56,7 +56,7 @@ jobs:
       - name: Upload coverage to Codecov (README badge)
         # OIDC tokens are not issued to PRs from forks, so the upload only runs for this repository's own pushes and PRs
         if: github.event_name == 'push' || github.event.pull_request.head.repo.full_name == github.repository
-        uses: codecov/codecov-action@303a32d7a59b442fa8d48b6a1cc6825c09c847a5 # v7.1.1
+        uses: codecov/codecov-action@84b928902c8a96b3233d9019a0c1384c2a593d32 # v7.2.0
         with:
           files: coveragereport/Cobertura.xml
           use_oidc: true
